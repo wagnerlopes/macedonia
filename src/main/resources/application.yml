@@ -96,3 +96,4 @@ spring:
 app:
     operadora: Plano de Saude Legal
     registroAns: 123456
+    versao: 1.0.12-prod

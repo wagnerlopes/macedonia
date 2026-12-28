@@ -10,7 +10,7 @@
     <meta name="generator" content="Astro v5.13.2" />
     <meta name="theme-color" content="#712cf9" />
 
-    <title>Macedonia · WagnerSoft v1.0.2-alpha</title>
+    <title>Macedonia · WagnerSoft</title>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 
     <link rel="stylesheet" type="text/css" media="all" href="../css/macedonia.css" th:href="@{/css/macedonia.css}"/>
@@ -155,7 +155,7 @@
 
     <header class="navbar sticky-top bg-dark flex-md-nowrap p-0 shadow" data-bs-theme="dark">
 
-      <a class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white" href="#"><span th:utext="#{app.name}">Maced&ocirc;nia</span></a>
+      <a class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white" href="#"><span th:utext="#{app.name(${session.versao})}">Maced&ocirc;nia</span></a>
 
       <ul class="navbar-nav flex-row">
 

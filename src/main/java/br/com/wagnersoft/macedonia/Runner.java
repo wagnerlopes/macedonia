@@ -2,6 +2,7 @@ package br.com.wagnersoft.macedonia;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.web.servlet.ServletRegistrationBean;
@@ -26,6 +27,9 @@ public class Runner {
 
   private static final Logger logger = LoggerFactory.getLogger(Runner.class);
 
+  @Value("${app.versao}")
+  private String versao;
+  
   @Bean
   public ServletRegistrationBean<Servlet> h2ServletRegistration() {
     final Servlet servlet = new org.h2.server.web.JakartaWebServlet();
@@ -38,6 +42,7 @@ public class Runner {
     logger.info("+++ Index +++");
     session.setMaxInactiveInterval(0);
     session.setAttribute("usr", " Meu Truta ");
+    session.setAttribute("versao", versao);
     model.addAttribute("menu", "index");
     return "index";
   }
