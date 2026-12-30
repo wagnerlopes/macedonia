@@ -1,4 +1,13 @@
-@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+/*!
+ * ==========================================================================
+ * Macedônia | Sistema de Emissão de Guias de Saúde
+ * ==========================================================================
+ * Arquivo : macedonia.css
+ * Autor   : WagnerSoft IT Solutions
+ * Versão  : 1.0.12-prod
+ * Função  : Estilos globais, componentes e responsividade da aplicação.
+ * ==========================================================================
+ */
 
 .bi {
   display: inline-block;
